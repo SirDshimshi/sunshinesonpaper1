@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>עוזר פיזיקה</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <h1>עוזר פיזיקה</h1>
+    <p class="subtitle">עוזר AI להוראת פיזיקה בסגנון ההוראה שלך —הכל בעברית מהיסוד</p>
+  </header>
+
+  <main>
+    <section class="card" id="material-section">
+      <h2>1. material ההוראה שלך</h2>
+      <p>הדבק או העלה קובץ Markdown של הסברים, מצגות, בעיות וטיפים — החומר הזה מעצב את ההסברים של העוזר.</p>
+      <textarea id="material-text" rows="8" placeholder="# Topic: חוקי ניוטון&#10;הסבר בעברית...&#10;## Formula: F = m * a&#10;### Example: Problem&#10;Problem: ...&#10;- Step 1: ...&#10;### Tips&#10;- טיפ 1"></textarea>
+      <div class="row">
+        <button id="btn-save-text">שמור חומר כבסיס ידע</button>
+        <label class="file-label">
+          העלאת קובץ Markdown
+          <input type="file" id="file-input" accept=".md,.txt,text/markdown,text/plain">
+        </label>
+      </div>
+      <div id="material-status" class="status"></div>
+      <div id="topics-list"></div>
+    </section>
+
+    <section class="card" id="solve-section">
+      <h2>2. ניתוח בעיה</h2>
+      <div class="row level-row">
+        <span>רמה:</span>
+        <label><input type="radio" name="level" value="high_school" checked> תיכון</label>
+        <label><input type="radio" name="level" value="university"> אוניברסיטה</label>
+      </div>
+      <textarea id="problem-text" rows="5" placeholder="הדבק בעיית פיזיקה בעברית, אנגלית או שפה אחרת..."></textarea>
+      <div class="row">
+        <button id="btn-analyze">נתח ופתור שלב-אחר-שלב</button>
+        <label class="file-label">
+          העלאת תמונת בעיה (OCR)
+          <input type="file" id="image-input" accept="image/*">
+        </label>
+      </div>
+      <div id="ocr-status" class="status"></div>
+      <div id="hint-box" class="hint hidden">
+        <h3>רמז</h3>
+        <pre id="hint-content"></pre>
+        <button id="btn-show-solution">הצג את הפתרון המלא</button>
+      </div>
+      <div id="solution-box" class="solution hidden">
+        <h3 id="solution-title"></h3>
+        <ol id="solution-steps"></ol>
+        <div id="solution-extras"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>קוד פתוח ברישיון MIT — הכל בעברית, פריסת RTL.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>
