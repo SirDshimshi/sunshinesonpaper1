@@ -34,3 +34,7 @@ history.
 ## Memory note
 - The agent has no automatic memory between sessions. This file is the memory:
   read it first, append to it at the end of each session.
+
+## Display preference
+- When showing the user the contents of a file, **show the full file inline in
+  Markdown format** in the chat. Do not show only the beginning of a file.
