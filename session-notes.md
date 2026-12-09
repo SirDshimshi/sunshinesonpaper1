@@ -64,3 +64,6 @@ history.
 5. `jawi4JZC-...jpg` — **Melon Towel** (melon=hotel towel, slit door light)
 6. `Wi5t5pkj-...jpg` — **The Reservoir Mosaic** (aerial reservoir and ponds)
 7. `aNqHBvS0-...jpg` — **Weber's Ladder** (Weber-Fechner chart)
+
+## Wisdom
+- "שזאם = תשתפר" (shzám = improve yourself) — user, 2026-12-09
