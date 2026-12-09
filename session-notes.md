@@ -44,6 +44,7 @@ history.
 2. **Shalom Ward** (`fZK5f1uj-...jpg`) — ward bedroom, two beds, quilt printed "shalom" (peace), light entering through open doorway, soft shadows. Phenomenon: light through an aperture; rectilinear propagation tan(theta)=h/d; penumbra w ~ s*L/D; pinhole perspective y'/f = y/z. Geophysics link: seismic shadow zones are planetary penumbras.
 3. **Panther's Skin** (`WvBBafvE-...jpg`) — hand holding Shota Rustaveli's "The Knight in the Panther's Skin" (Georgian), sharp cover, blurred room with bokeh. Phenomenon: shallow depth of field. Equations: thin lens 1/f=1/u+1/v; blur circle b ~ (f/N)|u_b-u|/u_b; DOF ~ 2Nc u^2/f^2. Link: diffraction limit theta=1.22 lambda/D; seismic Fresnel zone r_F ~ sqrt(lambda z/2).
 4. **Ashrei Page** (`bHlbMxYR-...jpg`) — open page of Hebrew prayer text (Ashrei heading, two columns, handwritten note), soft light. Phenomenon: diffuse reflection from paper. Equations: Lambert's cosine law I=I0 cos(theta); Mie scattering by cellulose fibers; ink absorption. Link: diffuse seismic scattering in heterogeneous Earth — same random-media math.
+5. **Melon Towel** (`jawi4JZC-...jpg`) — white towel embroidered with Hebrew "melon" (מלון = hotel), blurred person by wardrobe, door ajar with hallway light. Phenomenon: light through the narrow door slit + shallow DOF isolating the towel. Equations: single-slit diffraction a sin(theta)=m lambda; blur circle b ~ (f/N)|u_b-u|/u_b. Link: slit diffraction is the same math as seismic resolution through a narrow aperture/fault zone.
 
 ## Standing rule: automatic photo analysis
 - Every time the user sends a picture (attachment), the agent MUST:
@@ -52,7 +53,6 @@ history.
      explained in full detail and tied back to what is visible.
   3. Log the analysis (photo id, phenomenon, equations, theory links) in the
      Photo log section of this file, commit, and push to the session branch.
-5. **Melon Towel** (`jawi4JZC-...jpg`) — white towel embroidered with Hebrew "melon" (מלון = hotel), blurred person by wardrobe, door ajar with hallway light. Phenomenon: light through the narrow door slit + shallow DOF isolating the towel. Equations: single-slit diffraction a sin(theta)=m lambda; blur circle b ~ (f/N)|u_b-u|/u_b. Link: slit diffraction is the same math as seismic resolution through a narrow aperture/fault zone.
 
 ## Photo names
 1. `NEPZrwOh-...jpg` — **The Charred Wand** (burnt stick on Oxford dictionary)
