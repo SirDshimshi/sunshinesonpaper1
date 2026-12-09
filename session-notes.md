@@ -53,3 +53,10 @@ history.
   3. Log the analysis (photo id, phenomenon, equations, theory links) in the
      Photo log section of this file, commit, and push to the session branch.
 5. `jawi4JZC-...jpg` — white towel embroidered with Hebrew "melon" (מלון = hotel), blurred person by wardrobe, door ajar with hallway light. Phenomenon: light through the narrow door slit + shallow DOF isolating the towel. Equations: single-slit diffraction a sin(theta)=m lambda; blur circle b ~ (f/N)|u_b-u|/u_b. Link: slit diffraction is the same math as seismic resolution through a narrow aperture/fault zone.
+
+## Photo names
+1. `NEPZrwOh-...jpg` — **The Charred Wand** (burnt stick on Oxford dictionary)
+2. `fZK5f1uj-...jpg` — **Shalom Ward** (two-bed room, shalom quilt)
+3. `WvBBafvE-...jpg` — **Panther's Skin** (Rustaveli book, bokeh room)
+4. `bHlbMxYR-...jpg` — **Ashrei Page** (Hebrew prayer text)
+5. `jawi4JZC-...jpg` — **Melon Towel** (melon=hotel towel, slit door light)
