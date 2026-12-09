@@ -46,6 +46,7 @@ history.
 4. **Ashrei Page** (`bHlbMxYR-...jpg`) — open page of Hebrew prayer text (Ashrei heading, two columns, handwritten note), soft light. Phenomenon: diffuse reflection from paper. Equations: Lambert's cosine law I=I0 cos(theta); Mie scattering by cellulose fibers; ink absorption. Link: diffuse seismic scattering in heterogeneous Earth — same random-media math.
 5. **Melon Towel** (`jawi4JZC-...jpg`) — white towel embroidered with Hebrew "melon" (מלון = hotel), blurred person by wardrobe, door ajar with hallway light. Phenomenon: light through the narrow door slit + shallow DOF isolating the towel. Equations: single-slit diffraction a sin(theta)=m lambda; blur circle b ~ (f/N)|u_b-u|/u_b. Link: slit diffraction is the same math as seismic resolution through a narrow aperture/fault zone.
 6. **The Reservoir Mosaic** (`Wi5t5pkj-...jpg`) — aerial view of a central reservoir/lake ringed by smaller ponds, agricultural fields, dirt roads, rolling hills. Phenomenon: a lake surface is an equipotential of Earth's gravity field; aerial scale. Equations: hydrostatic equilibrium grad p = rho g, free surface W=const (geoid); ground sample distance GSD = pixel*h/f. Geophysics link: water surfaces trace the geoid — same equipotential physics as gravity anomaly mapping.
+7. **Weber's Ladder** (`aNqHBvS0-Weber-Fechner-Laws---Charts.jpg`) — chart of Weber & Fechner laws: logarithmic sensation curve, JND bars for weights (k=0.02), Weber fractions per sense. Phenomenon: psychophysical scaling. Equations: Weber's law dS/S=k; Fechner R=k ln(S/S0); Stevens R=a S^n. Geophysics link: earthquake magnitude M=log10(A/A0) and decibels L=10 log10(I/I0) are the same logarithmic scaling as Fechner — each +1 magnitude = 10x amplitude, ~31.6x energy.
 
 ## Standing rule: automatic photo analysis
 - Every time the user sends a picture (attachment), the agent MUST:
@@ -62,3 +63,4 @@ history.
 4. `bHlbMxYR-...jpg` — **Ashrei Page** (Hebrew prayer text)
 5. `jawi4JZC-...jpg` — **Melon Towel** (melon=hotel towel, slit door light)
 6. `Wi5t5pkj-...jpg` — **The Reservoir Mosaic** (aerial reservoir and ponds)
+7. `aNqHBvS0-...jpg` — **Weber's Ladder** (Weber-Fechner chart)
