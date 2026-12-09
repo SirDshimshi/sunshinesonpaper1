@@ -12,7 +12,7 @@ history.
 - Teaching philosophy: **curiosity above all**. Teach physics by engrossing
   curiosity first; equations come second and must be tied back to the visible
   phenomenon.
-- Language: the user speaks **Hebrew, English, and Arabic** (often mixed). A leading
+- Language: the user speaks **Hebrew, English, Arabic, and Persian** (often mixed). A leading
   "ha" / ה prefix on a word signals Hebrew (definite article "the").
 - Long-term goal: **train a model that thinks the way the user thinks** and can
   come up with new ideas (hypothesis-driven, connects observations to equations,
