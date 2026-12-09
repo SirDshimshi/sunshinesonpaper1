@@ -45,6 +45,7 @@ history.
 3. **Panther's Skin** (`WvBBafvE-...jpg`) — hand holding Shota Rustaveli's "The Knight in the Panther's Skin" (Georgian), sharp cover, blurred room with bokeh. Phenomenon: shallow depth of field. Equations: thin lens 1/f=1/u+1/v; blur circle b ~ (f/N)|u_b-u|/u_b; DOF ~ 2Nc u^2/f^2. Link: diffraction limit theta=1.22 lambda/D; seismic Fresnel zone r_F ~ sqrt(lambda z/2).
 4. **Ashrei Page** (`bHlbMxYR-...jpg`) — open page of Hebrew prayer text (Ashrei heading, two columns, handwritten note), soft light. Phenomenon: diffuse reflection from paper. Equations: Lambert's cosine law I=I0 cos(theta); Mie scattering by cellulose fibers; ink absorption. Link: diffuse seismic scattering in heterogeneous Earth — same random-media math.
 5. **Melon Towel** (`jawi4JZC-...jpg`) — white towel embroidered with Hebrew "melon" (מלון = hotel), blurred person by wardrobe, door ajar with hallway light. Phenomenon: light through the narrow door slit + shallow DOF isolating the towel. Equations: single-slit diffraction a sin(theta)=m lambda; blur circle b ~ (f/N)|u_b-u|/u_b. Link: slit diffraction is the same math as seismic resolution through a narrow aperture/fault zone.
+6. **The Reservoir Mosaic** (`Wi5t5pkj-...jpg`) — aerial view of a central reservoir/lake ringed by smaller ponds, agricultural fields, dirt roads, rolling hills. Phenomenon: a lake surface is an equipotential of Earth's gravity field; aerial scale. Equations: hydrostatic equilibrium grad p = rho g, free surface W=const (geoid); ground sample distance GSD = pixel*h/f. Geophysics link: water surfaces trace the geoid — same equipotential physics as gravity anomaly mapping.
 
 ## Standing rule: automatic photo analysis
 - Every time the user sends a picture (attachment), the agent MUST:
@@ -60,3 +61,4 @@ history.
 3. `WvBBafvE-...jpg` — **Panther's Skin** (Rustaveli book, bokeh room)
 4. `bHlbMxYR-...jpg` — **Ashrei Page** (Hebrew prayer text)
 5. `jawi4JZC-...jpg` — **Melon Towel** (melon=hotel towel, slit door light)
+6. `Wi5t5pkj-...jpg` — **The Reservoir Mosaic** (aerial reservoir and ponds)
