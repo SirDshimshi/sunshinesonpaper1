@@ -38,3 +38,7 @@ history.
 ## Display preference
 - When showing the user the contents of a file, **show the full file inline in
   Markdown format** in the chat. Do not show only the beginning of a file.
+
+## Photo log (training data)
+1. `NEPZrwOh-IMG_20261207_134627.jpg` — charred wooden stick on Oxford dictionary cover. Phenomenon: pyrolysis/combustion of wood. Equations: cellulose pyrolysis, C + O2 -> CO2 (dH=-393.5 kJ/mol), Fourier's law q=-k grad T, heat equation, char depth ~ sqrt(alpha t), penumbra width. Geophysics link: same heat equation governs geothermal heat flow q=-k dT/dz (~65 mW/m^2 continental).
+2. `fZK5f1uj-...jpg` — ward bedroom, two beds, quilt printed "shalom" (peace), light entering through open doorway, soft shadows. Phenomenon: light through an aperture; rectilinear propagation tan(theta)=h/d; penumbra w ~ s*L/D; pinhole perspective y'/f = y/z. Geophysics link: seismic shadow zones are planetary penumbras.
